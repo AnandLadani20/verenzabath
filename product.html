@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pdPageTitle">Product Details | Verenza Stainless Steel Bathroom Accessories</title>
+  <meta name="description" content="Full specifications, finishes and pricing for Verenza premium stainless steel bathroom and kitchen accessories." />
+  <link rel="canonical" href="https://www.verenza.com/product.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="grain"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <div id="preloader"><span class="pre-mark">Verenza</span><div class="loader-bar"></div></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header header--overlay">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo/verenza.png" alt="Verenza logo" class="logo-dark" />
+        <img src="assets/images/logo/verenzaWhite.png" alt="Verenza white logo" class="logo-white" />
+      </a>
+      <div class="header-right">
+        <nav class="main-nav-inline">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="products.html" class="active">Products</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="catalogue.html">Catalogue</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a href="contact.html" class="header-quote">Get a Quote</a>
+        <button class="menu-trigger" id="menuTrigger" aria-label="Open menu">
+          <span class="bars"><span></span><span></span><span></span></span>
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== NAV OVERLAY ===================== -->
+  <div class="nav-overlay" id="navOverlay">
+    <button class="nav-close" id="navClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <div class="nav-overlay-inner">
+      <ul class="nav-links">
+        <li><a href="index.html" data-preview="home">Home</a></li>
+        <li><a href="about.html" data-preview="about">About Us</a></li>
+        <li><a href="products.html" data-preview="products">Products</a></li>
+        <li><a href="gallery.html" data-preview="gallery">Gallery</a></li>
+        <li><a href="catalogue.html" data-preview="catalogue">Catalogue</a></li>
+        <li><a href="contact.html" data-preview="contact">Contact Us</a></li>
+      </ul>
+      <div class="nav-overlay-media">
+        <img src="products/RE-201.jpg" class="nav-preview" data-key="home" alt="" />
+        <img src="products/CA-405.jpg" class="nav-preview" data-key="about" alt="" />
+        <img src="products/KV-104.jpg" class="nav-preview is-active" data-key="products" alt="" />
+        <img src="products/BR-305.jpg" class="nav-preview" data-key="gallery" alt="" />
+        <img src="products/510.jpg" class="nav-preview" data-key="catalogue" alt="" />
+        <img src="products/CA-401.jpg" class="nav-preview" data-key="contact" alt="" />
+      </div>
+    </div>
+    <div class="nav-overlay-foot">
+      <span>&copy; <span id="year2"></span> Verenza Enterprise</span>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== BREADCRUMB ===================== -->
+  <section class="section" style="padding:150px 0 0;">
+    <div class="container">
+      <div class="breadcrumb-row" style="justify-content:flex-start; color:var(--ink-50);">
+        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="products.html">Products</a><span class="sep">/</span>
+        <span id="pdCategory">Category</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUCT DETAIL ===================== -->
+  <section class="section" style="padding-top:24px;">
+    <div class="container">
+      <div class="grid-12" style="align-items:start;">
+        <div class="g-span-7">
+          <div class="pd-main-image">
+            <img id="pdMainImage" src="" alt="" />
+          </div>
+          <div class="pd-thumbs" id="pdThumbs"></div>
+        </div>
+        <div class="g-span-5">
+          <span class="tag pd-collection-tag" id="pdCollectionTag">Collection</span>
+          <h1 class="display-2" id="pdName">Product Name</h1>
+          <div class="pd-series" id="pdSeries">Series &middot; Material</div>
+          <div class="pd-price" id="pdPrice">&#8377;0</div>
+          <p class="pd-description" id="pdDescription">Description</p>
+          <ul class="pd-features" id="pdFeatures"></ul>
+          <div class="btn-row">
+            <a href="#" id="pdWhatsapp" class="btn-fill" target="_blank" rel="noopener"><span><i class="fa-brands fa-whatsapp"></i>&nbsp; Enquire Now</span></a>
+            <a href="assets/pdf/verenza-full-catalog.pdf" class="btn-outline-editorial" download><i class="fa-solid fa-file-pdf"></i>&nbsp; Catalogue</a>
+          </div>
+          <div class="pd-specs" id="pdSpecs"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RELATED ===================== -->
+  <section class="section bg-deep" id="pdRelatedSection">
+    <div class="container">
+      <span class="tag">You May Also Like</span>
+      <h2 class="section-title" id="pdRelatedHeading">More from this collection</h2>
+      <div class="product-grid" id="pdRelated" style="margin-top:40px;"></div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><img src="assets/images/logo/verenzaWhite.png" alt="Verenza" class="logo-footer" /></a>
+          <p>Verenza designs and manufactures premium stainless steel bathroom and kitchen accessories — combining modern aesthetics with industrial-grade durability.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Sitemap</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="catalogue.html">Catalogue</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="products.html#kv">Towel Rings</a></li>
+            <li><a href="products.html#br">Towel Hangers</a></li>
+            <li><a href="products.html#ca">Corner Shelves</a></li>
+            <li><a href="products.html#bath">Bath Racks &amp; Holders</a></li>
+            <li><a href="products.html#kt">Kitchen Organizers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li><a href="mailto:info@verenza.com">info@verenza.com</a></li>
+            <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+            <li><span style="color:rgba(255,255,255,.55); font-size:14px; display:block; margin-top:4px;">123 Industrial Estate, Rajkot, Gujarat</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Verenza Enterprise. All Rights Reserved.</p>
+        <p><a href="#">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="#">Terms &amp; Conditions</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/910000000000" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <a href="#" class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></a>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.16/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/products-json.js"></script>
+  <script src="assets/js/product-detail.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

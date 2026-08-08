@@ -1,0 +1,2440 @@
+[
+  {
+    "id": 1,
+    "name": "Napkin Holder",
+    "series": "NV-101",
+    "collection": "Novelle",
+    "price": "₹212",
+    "priceValue": 212,
+    "category": "Napkin Holder",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Novelle Series",
+      "Series No. NV-101",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "NV-101",
+      "Collection": "Novelle",
+      "Material": "S.S 202",
+      "MRP": "₹212",
+      "Weight": "0.247 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Napkin Holder from Verenza Novelle collection. Series NV-101. Material: S.S 202. MRP ₹212.",
+    "image": "assets/images/products/KV-101.jpg",
+    "images": [
+      "assets/images/products/KV-101.jpg"
+    ],
+    "pdf": "assets/pdf/products/NV-101.pdf",
+    "weight": "0.247 gm"
+  },
+  {
+    "id": 2,
+    "name": "Soap Dish",
+    "series": "NV-102",
+    "collection": "Novelle",
+    "price": "₹200",
+    "priceValue": 200,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Novelle Series",
+      "Series No. NV-102",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "NV-102",
+      "Collection": "Novelle",
+      "Material": "S.S 202",
+      "MRP": "₹200",
+      "Weight": "0.175 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Soap Dish from Verenza Novelle collection. Series NV-102. Material: S.S 202. MRP ₹200.",
+    "image": "assets/images/products/KV-102.jpg",
+    "images": [
+      "assets/images/products/KV-102.jpg"
+    ],
+    "pdf": "assets/pdf/products/NV-102.pdf",
+    "weight": "0.175 gm"
+  },
+  {
+    "id": 3,
+    "name": "Robe Hook",
+    "series": "NV-103",
+    "collection": "Novelle",
+    "price": "₹120",
+    "priceValue": 120,
+    "category": "Robe Hook",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 3.50 inch x W: 2.50 inch x H: 2.50 inch",
+    "features": [
+      "Verenza Novelle Series",
+      "Series No. NV-103",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "NV-103",
+      "Collection": "Novelle",
+      "Material": "S.S 202",
+      "MRP": "₹120",
+      "Weight": "0.75 gm",
+      "Dimensions": "L: 3.50 inch x W: 2.50 inch x H: 2.50 inch"
+    },
+    "description": "Robe Hook from Verenza Novelle collection. Series NV-103. Material: S.S 202. MRP ₹120.",
+    "image": "assets/images/products/KV-103.jpg",
+    "images": [
+      "assets/images/products/KV-103.jpg"
+    ],
+    "pdf": "assets/pdf/products/NV-103.pdf",
+    "weight": "0.75 gm"
+  },
+  {
+    "id": 4,
+    "name": "Towel Stand",
+    "series": "NV-104",
+    "collection": "Novelle",
+    "price": "₹330",
+    "priceValue": 330,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 25 inch x W: 4 inch x H: 3.50 inch",
+    "features": [
+      "Verenza Novelle Series",
+      "Series No. NV-104",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "NV-104",
+      "Collection": "Novelle",
+      "Material": "S.S 202",
+      "MRP": "₹330",
+      "Weight": "0.375 gm",
+      "Dimensions": "L: 25 inch x W: 4 inch x H: 3.50 inch"
+    },
+    "description": "Towel Stand from Verenza Novelle collection. Series NV-104. Material: S.S 202. MRP ₹330.",
+    "image": "assets/images/products/KV-104.jpg",
+    "images": [
+      "assets/images/products/KV-104.jpg"
+    ],
+    "pdf": "assets/pdf/products/NV-104.pdf",
+    "weight": "0.375 gm"
+  },
+  {
+    "id": 5,
+    "name": "Tooth Brush Holder",
+    "series": "NV-105",
+    "collection": "Novelle",
+    "price": "₹260",
+    "priceValue": 260,
+    "category": "Tooth Brush Holder",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Novelle Series",
+      "Series No. NV-105",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "NV-105",
+      "Collection": "Novelle",
+      "Material": "S.S 202",
+      "MRP": "₹260",
+      "Weight": "0.190 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Tooth Brush Holder from Verenza Novelle collection. Series NV-105. Material: S.S 202. MRP ₹260.",
+    "image": "assets/images/products/KV-105.jpg",
+    "images": [
+      "assets/images/products/KV-105.jpg"
+    ],
+    "pdf": "assets/pdf/products/NV-105.pdf",
+    "weight": "0.190 gm"
+  },
+  {
+    "id": 6,
+    "name": "Liquid Dispenser",
+    "series": "NV-106",
+    "collection": "Novelle",
+    "price": "₹350",
+    "priceValue": 350,
+    "category": "Soap Dispenser",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Novelle Series",
+      "Series No. NV-106",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "NV-106",
+      "Collection": "Novelle",
+      "Material": "S.S 202",
+      "MRP": "₹350",
+      "Weight": "0.195 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Liquid Dispenser from Verenza Novelle collection. Series NV-106. Material: S.S 202. MRP ₹350.",
+    "image": "assets/images/products/KV-106.jpg",
+    "images": [
+      "assets/images/products/KV-106.jpg"
+    ],
+    "pdf": "assets/pdf/products/NV-106.pdf",
+    "weight": "0.195 gm"
+  },
+  {
+    "id": 7,
+    "name": "Soap Dish With Tooth Brush Holder",
+    "series": "NV-107",
+    "collection": "Novelle",
+    "price": "₹360",
+    "priceValue": 360,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch",
+    "features": [
+      "Verenza Novelle Series",
+      "Series No. NV-107",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "NV-107",
+      "Collection": "Novelle",
+      "Material": "S.S 202",
+      "MRP": "₹360",
+      "Weight": "0.331 gm",
+      "Dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch"
+    },
+    "description": "Soap Dish With Tooth Brush Holder from Verenza Novelle collection. Series NV-107. Material: S.S 202. MRP ₹360.",
+    "image": "assets/images/products/KV-107.jpg",
+    "images": [
+      "assets/images/products/KV-107.jpg"
+    ],
+    "pdf": "assets/pdf/products/NV-107.pdf",
+    "weight": "0.331 gm"
+  },
+  {
+    "id": 8,
+    "name": "Double Soap Dish",
+    "series": "NV-108",
+    "collection": "Novelle",
+    "price": "₹290",
+    "priceValue": 290,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch",
+    "features": [
+      "Verenza Novelle Series",
+      "Series No. NV-108",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "NV-108",
+      "Collection": "Novelle",
+      "Material": "S.S 202",
+      "MRP": "₹290",
+      "Weight": "0.215 gm",
+      "Dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch"
+    },
+    "description": "Double Soap Dish from Verenza Novelle collection. Series NV-108. Material: S.S 202. MRP ₹290.",
+    "image": "assets/images/products/KV-108.jpg",
+    "images": [
+      "assets/images/products/KV-108.jpg"
+    ],
+    "pdf": "assets/pdf/products/NV-108.pdf",
+    "weight": "0.215 gm"
+  },
+  {
+    "id": 9,
+    "name": "Towel Rack",
+    "series": "NV-109",
+    "collection": "Novelle",
+    "price": "₹836",
+    "priceValue": 836,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 25.5 inch x W: 10 inch x H: 5 inch",
+    "features": [
+      "Verenza Novelle Series",
+      "Series No. NV-109",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "NV-109",
+      "Collection": "Novelle",
+      "Material": "S.S 202",
+      "MRP": "₹836",
+      "Weight": "1 kg 0.95 gm",
+      "Dimensions": "L: 25.5 inch x W: 10 inch x H: 5 inch"
+    },
+    "description": "Towel Rack from Verenza Novelle collection. Series NV-109. Material: S.S 202. MRP ₹836.",
+    "image": "assets/images/products/KV-109.jpg",
+    "images": [
+      "assets/images/products/KV-109.jpg"
+    ],
+    "pdf": "assets/pdf/products/NV-109.pdf",
+    "weight": "1 kg 0.95 gm"
+  },
+  {
+    "id": 10,
+    "name": "Napkin Holder",
+    "series": "LM-201",
+    "collection": "Lumora",
+    "price": "₹230",
+    "priceValue": 230,
+    "category": "Napkin Holder",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch",
+    "features": [
+      "Verenza Lumora Series",
+      "Series No. LM-201",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "LM-201",
+      "Collection": "Lumora",
+      "Material": "S.S 202",
+      "MRP": "₹230",
+      "Weight": "0.317 gm",
+      "Dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch"
+    },
+    "description": "Napkin Holder from Verenza Lumora collection. Series LM-201. Material: S.S 202. MRP ₹230.",
+    "image": "assets/images/products/RE-201.jpg",
+    "images": [
+      "assets/images/products/RE-201.jpg"
+    ],
+    "pdf": "assets/pdf/products/LM-201.pdf",
+    "weight": "0.317 gm"
+  },
+  {
+    "id": 11,
+    "name": "Soap Dish",
+    "series": "LM-202",
+    "collection": "Lumora",
+    "price": "₹236",
+    "priceValue": 236,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Lumora Series",
+      "Series No. LM-202",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "LM-202",
+      "Collection": "Lumora",
+      "Material": "S.S 202",
+      "MRP": "₹236",
+      "Weight": "0.171 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Soap Dish from Verenza Lumora collection. Series LM-202. Material: S.S 202. MRP ₹236.",
+    "image": "assets/images/products/RE-202.jpg",
+    "images": [
+      "assets/images/products/RE-202.jpg"
+    ],
+    "pdf": "assets/pdf/products/LM-202.pdf",
+    "weight": "0.171 gm"
+  },
+  {
+    "id": 12,
+    "name": "Robe Hook",
+    "series": "LM-203",
+    "collection": "Lumora",
+    "price": "₹128",
+    "priceValue": 128,
+    "category": "Robe Hook",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 3.50 inch x W: 2.50 inch x H: 2.50 inch",
+    "features": [
+      "Verenza Lumora Series",
+      "Series No. LM-203",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "LM-203",
+      "Collection": "Lumora",
+      "Material": "S.S 202",
+      "MRP": "₹128",
+      "Weight": "0.65 gm",
+      "Dimensions": "L: 3.50 inch x W: 2.50 inch x H: 2.50 inch"
+    },
+    "description": "Robe Hook from Verenza Lumora collection. Series LM-203. Material: S.S 202. MRP ₹128.",
+    "image": "assets/images/products/RE-203.jpg",
+    "images": [
+      "assets/images/products/RE-203.jpg"
+    ],
+    "pdf": "assets/pdf/products/LM-203.pdf",
+    "weight": "0.65 gm"
+  },
+  {
+    "id": 13,
+    "name": "Towel Stand",
+    "series": "LM-204",
+    "collection": "Lumora",
+    "price": "₹340",
+    "priceValue": 340,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 25 inch x W: 4 inch x H: 3.50 inch",
+    "features": [
+      "Verenza Lumora Series",
+      "Series No. LM-204",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "LM-204",
+      "Collection": "Lumora",
+      "Material": "S.S 202",
+      "MRP": "₹340",
+      "Weight": "0.417 gm",
+      "Dimensions": "L: 25 inch x W: 4 inch x H: 3.50 inch"
+    },
+    "description": "Towel Stand from Verenza Lumora collection. Series LM-204. Material: S.S 202. MRP ₹340.",
+    "image": "assets/images/products/RE-204.jpg",
+    "images": [
+      "assets/images/products/RE-204.jpg"
+    ],
+    "pdf": "assets/pdf/products/LM-204.pdf",
+    "weight": "0.417 gm"
+  },
+  {
+    "id": 14,
+    "name": "Tooth Brush Holder",
+    "series": "LM-205",
+    "collection": "Lumora",
+    "price": "₹310",
+    "priceValue": 310,
+    "category": "Tooth Brush Holder",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Lumora Series",
+      "Series No. LM-205",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "LM-205",
+      "Collection": "Lumora",
+      "Material": "S.S 202",
+      "MRP": "₹310",
+      "Weight": "0.191 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Tooth Brush Holder from Verenza Lumora collection. Series LM-205. Material: S.S 202. MRP ₹310.",
+    "image": "assets/images/products/RE-205.jpg",
+    "images": [
+      "assets/images/products/RE-205.jpg"
+    ],
+    "pdf": "assets/pdf/products/LM-205.pdf",
+    "weight": "0.191 gm"
+  },
+  {
+    "id": 15,
+    "name": "Liquid Dispenser",
+    "series": "LM-206",
+    "collection": "Lumora",
+    "price": "₹376",
+    "priceValue": 376,
+    "category": "Soap Dispenser",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Lumora Series",
+      "Series No. LM-206",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "LM-206",
+      "Collection": "Lumora",
+      "Material": "S.S 202",
+      "MRP": "₹376",
+      "Weight": "0.190 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Liquid Dispenser from Verenza Lumora collection. Series LM-206. Material: S.S 202. MRP ₹376.",
+    "image": "assets/images/products/RE-206.jpg",
+    "images": [
+      "assets/images/products/RE-206.jpg"
+    ],
+    "pdf": "assets/pdf/products/LM-206.pdf",
+    "weight": "0.190 gm"
+  },
+  {
+    "id": 16,
+    "name": "Soap Dish With Tooth Brush Holder",
+    "series": "LM-207",
+    "collection": "Lumora",
+    "price": "₹380",
+    "priceValue": 380,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch",
+    "features": [
+      "Verenza Lumora Series",
+      "Series No. LM-207",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "LM-207",
+      "Collection": "Lumora",
+      "Material": "S.S 202",
+      "MRP": "₹380",
+      "Weight": "0.351 gm",
+      "Dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch"
+    },
+    "description": "Soap Dish With Tooth Brush Holder from Verenza Lumora collection. Series LM-207. Material: S.S 202. MRP ₹380.",
+    "image": "assets/images/products/RE-207.jpg",
+    "images": [
+      "assets/images/products/RE-207.jpg"
+    ],
+    "pdf": "assets/pdf/products/LM-207.pdf",
+    "weight": "0.351 gm"
+  },
+  {
+    "id": 17,
+    "name": "Double Soap Dish",
+    "series": "LM-208",
+    "collection": "Lumora",
+    "price": "₹306",
+    "priceValue": 306,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch",
+    "features": [
+      "Verenza Lumora Series",
+      "Series No. LM-208",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "LM-208",
+      "Collection": "Lumora",
+      "Material": "S.S 202",
+      "MRP": "₹306",
+      "Weight": "0.329 gm",
+      "Dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch"
+    },
+    "description": "Double Soap Dish from Verenza Lumora collection. Series LM-208. Material: S.S 202. MRP ₹306.",
+    "image": "assets/images/products/RE-208.jpg",
+    "images": [
+      "assets/images/products/RE-208.jpg"
+    ],
+    "pdf": "assets/pdf/products/LM-208.pdf",
+    "weight": "0.329 gm"
+  },
+  {
+    "id": 18,
+    "name": "Towel Rack",
+    "series": "LM-209",
+    "collection": "Lumora",
+    "price": "₹800",
+    "priceValue": 800,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 25.5 inch x W: 10 inch x H: 5 inch",
+    "features": [
+      "Verenza Lumora Series",
+      "Series No. LM-209",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "LM-209",
+      "Collection": "Lumora",
+      "Material": "S.S 202",
+      "MRP": "₹800",
+      "Weight": "0.715 gm",
+      "Dimensions": "L: 25.5 inch x W: 10 inch x H: 5 inch"
+    },
+    "description": "Towel Rack from Verenza Lumora collection. Series LM-209. Material: S.S 202. MRP ₹800.",
+    "image": "assets/images/products/RE-209.jpg",
+    "images": [
+      "assets/images/products/RE-209.jpg"
+    ],
+    "pdf": "assets/pdf/products/LM-209.pdf",
+    "weight": "0.715 gm"
+  },
+  {
+    "id": 19,
+    "name": "Napkin Holder",
+    "series": "CS-301",
+    "collection": "Cassia",
+    "price": "₹270",
+    "priceValue": 270,
+    "category": "Napkin Holder",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 9.75 inch x W: 5.50 inch x H: 5 inch",
+    "features": [
+      "Verenza Cassia Series",
+      "Series No. CS-301",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CS-301",
+      "Collection": "Cassia",
+      "Material": "S.S 202",
+      "MRP": "₹270",
+      "Weight": "0.213 gm",
+      "Dimensions": "L: 9.75 inch x W: 5.50 inch x H: 5 inch"
+    },
+    "description": "Napkin Holder from Verenza Cassia collection. Series CS-301. Material: S.S 202. MRP ₹270.",
+    "image": "assets/images/products/BR-301.jpg",
+    "images": [
+      "assets/images/products/BR-301.jpg"
+    ],
+    "pdf": "assets/pdf/products/CS-301.pdf",
+    "weight": "0.213 gm"
+  },
+  {
+    "id": 20,
+    "name": "Soap Dish",
+    "series": "CS-302",
+    "collection": "Cassia",
+    "price": "₹256",
+    "priceValue": 256,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5.50 inch x H: 5 inch",
+    "features": [
+      "Verenza Cassia Series",
+      "Series No. CS-302",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CS-302",
+      "Collection": "Cassia",
+      "Material": "S.S 202",
+      "MRP": "₹256",
+      "Weight": "0.196 gm",
+      "Dimensions": "L: 6 inch x W: 5.50 inch x H: 5 inch"
+    },
+    "description": "Soap Dish from Verenza Cassia collection. Series CS-302. Material: S.S 202. MRP ₹256.",
+    "image": "assets/images/products/BR-302.jpg",
+    "images": [
+      "assets/images/products/BR-302.jpg"
+    ],
+    "pdf": "assets/pdf/products/CS-302.pdf",
+    "weight": "0.196 gm"
+  },
+  {
+    "id": 21,
+    "name": "Robe Hook",
+    "series": "CS-303",
+    "collection": "Cassia",
+    "price": "₹190",
+    "priceValue": 190,
+    "category": "Robe Hook",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 4.50 inch x W: 4 inch x H: 2.15 inch",
+    "features": [
+      "Verenza Cassia Series",
+      "Series No. CS-303",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CS-303",
+      "Collection": "Cassia",
+      "Material": "S.S 202",
+      "MRP": "₹190",
+      "Weight": "0.120 gm",
+      "Dimensions": "L: 4.50 inch x W: 4 inch x H: 2.15 inch"
+    },
+    "description": "Robe Hook from Verenza Cassia collection. Series CS-303. Material: S.S 202. MRP ₹190.",
+    "image": "assets/images/products/BR-303.jpg",
+    "images": [
+      "assets/images/products/BR-303.jpg"
+    ],
+    "pdf": "assets/pdf/products/CS-303.pdf",
+    "weight": "0.120 gm"
+  },
+  {
+    "id": 22,
+    "name": "Towel Stand",
+    "series": "CS-304",
+    "collection": "Cassia",
+    "price": "₹420",
+    "priceValue": 420,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 25.50 inch x W: 4.75 inch x H: 3.75 inch",
+    "features": [
+      "Verenza Cassia Series",
+      "Series No. CS-304",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CS-304",
+      "Collection": "Cassia",
+      "Material": "S.S 202",
+      "MRP": "₹420",
+      "Weight": "0.360 gm",
+      "Dimensions": "L: 25.50 inch x W: 4.75 inch x H: 3.75 inch"
+    },
+    "description": "Towel Stand from Verenza Cassia collection. Series CS-304. Material: S.S 202. MRP ₹420.",
+    "image": "assets/images/products/BR-304.jpg",
+    "images": [
+      "assets/images/products/BR-304.jpg"
+    ],
+    "pdf": "assets/pdf/products/CS-304.pdf",
+    "weight": "0.360 gm"
+  },
+  {
+    "id": 23,
+    "name": "Tooth Brush Holder",
+    "series": "CS-305",
+    "collection": "Cassia",
+    "price": "₹336",
+    "priceValue": 336,
+    "category": "Tooth Brush Holder",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5.50 inch x H: 5 inch",
+    "features": [
+      "Verenza Cassia Series",
+      "Series No. CS-305",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CS-305",
+      "Collection": "Cassia",
+      "Material": "S.S 202",
+      "MRP": "₹336",
+      "Weight": "0.285 gm",
+      "Dimensions": "L: 6 inch x W: 5.50 inch x H: 5 inch"
+    },
+    "description": "Tooth Brush Holder from Verenza Cassia collection. Series CS-305. Material: S.S 202. MRP ₹336.",
+    "image": "assets/images/products/BR-305.jpg",
+    "images": [
+      "assets/images/products/BR-305.jpg"
+    ],
+    "pdf": "assets/pdf/products/CS-305.pdf",
+    "weight": "0.285 gm"
+  },
+  {
+    "id": 24,
+    "name": "Liquid Dispenser",
+    "series": "CS-306",
+    "collection": "Cassia",
+    "price": "₹410",
+    "priceValue": 410,
+    "category": "Soap Dispenser",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5.50 inch x H: 5 inch",
+    "features": [
+      "Verenza Cassia Series",
+      "Series No. CS-306",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CS-306",
+      "Collection": "Cassia",
+      "Material": "S.S 202",
+      "MRP": "₹410",
+      "Weight": "0.340 gm",
+      "Dimensions": "L: 6 inch x W: 5.50 inch x H: 5 inch"
+    },
+    "description": "Liquid Dispenser from Verenza Cassia collection. Series CS-306. Material: S.S 202. MRP ₹410.",
+    "image": "assets/images/products/BR-306.jpg",
+    "images": [
+      "assets/images/products/BR-306.jpg"
+    ],
+    "pdf": "assets/pdf/products/CS-306.pdf",
+    "weight": "0.340 gm"
+  },
+  {
+    "id": 25,
+    "name": "Soap Dish With Tooth Brush Holder",
+    "series": "CS-307",
+    "collection": "Cassia",
+    "price": "₹440",
+    "priceValue": 440,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 9.75 inch x W: 5.50 inch x H: 5 inch",
+    "features": [
+      "Verenza Cassia Series",
+      "Series No. CS-307",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CS-307",
+      "Collection": "Cassia",
+      "Material": "S.S 202",
+      "MRP": "₹440",
+      "Weight": "0.465 gm",
+      "Dimensions": "L: 9.75 inch x W: 5.50 inch x H: 5 inch"
+    },
+    "description": "Soap Dish With Tooth Brush Holder from Verenza Cassia collection. Series CS-307. Material: S.S 202. MRP ₹440.",
+    "image": "assets/images/products/BR-307.jpg",
+    "images": [
+      "assets/images/products/BR-307.jpg"
+    ],
+    "pdf": "assets/pdf/products/CS-307.pdf",
+    "weight": "0.465 gm"
+  },
+  {
+    "id": 26,
+    "name": "Double Soap Dish",
+    "series": "CS-308",
+    "collection": "Cassia",
+    "price": "₹423",
+    "priceValue": 423,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 9.75 inch x W: 5.50 inch x H: 5 inch",
+    "features": [
+      "Verenza Cassia Series",
+      "Series No. CS-308",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CS-308",
+      "Collection": "Cassia",
+      "Material": "S.S 202",
+      "MRP": "₹423",
+      "Weight": "0.378 gm",
+      "Dimensions": "L: 9.75 inch x W: 5.50 inch x H: 5 inch"
+    },
+    "description": "Double Soap Dish from Verenza Cassia collection. Series CS-308. Material: S.S 202. MRP ₹423.",
+    "image": "assets/images/products/BR-308.jpg",
+    "images": [
+      "assets/images/products/BR-308.jpg"
+    ],
+    "pdf": "assets/pdf/products/CS-308.pdf",
+    "weight": "0.378 gm"
+  },
+  {
+    "id": 27,
+    "name": "Towel Rack",
+    "series": "CS-309",
+    "collection": "Cassia",
+    "price": "₹910",
+    "priceValue": 910,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 25.5 inch x W: 10 inch x H: 5 inch",
+    "features": [
+      "Verenza Cassia Series",
+      "Series No. CS-309",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CS-309",
+      "Collection": "Cassia",
+      "Material": "S.S 202",
+      "MRP": "₹910",
+      "Weight": "1 kg 0.150 gm",
+      "Dimensions": "L: 25.5 inch x W: 10 inch x H: 5 inch"
+    },
+    "description": "Towel Rack from Verenza Cassia collection. Series CS-309. Material: S.S 202. MRP ₹910.",
+    "image": "assets/images/products/BR-309.jpg",
+    "images": [
+      "assets/images/products/BR-309.jpg"
+    ],
+    "pdf": "assets/pdf/products/CS-309.pdf",
+    "weight": "1 kg 0.150 gm"
+  },
+  {
+    "id": 28,
+    "name": "Soap Dish With Tooth Brush Holder & Liquid Dispenser",
+    "series": "CS-310",
+    "collection": "Cassia",
+    "price": "₹720",
+    "priceValue": 720,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "As per catalogue",
+    "features": [
+      "Verenza Cassia Series",
+      "Series No. CS-310",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CS-310",
+      "Collection": "Cassia",
+      "Material": "S.S 202",
+      "MRP": "₹720",
+      "Weight": "0.785 gm"
+    },
+    "description": "Soap Dish With Tooth Brush Holder & Liquid Dispenser from Verenza Cassia collection. Series CS-310. Material: S.S 202. MRP ₹720.",
+    "image": "assets/images/products/BR-310.jpg",
+    "images": [
+      "assets/images/products/BR-310.jpg"
+    ],
+    "pdf": "assets/pdf/products/CS-310.pdf",
+    "weight": "0.785 gm"
+  },
+  {
+    "id": 29,
+    "name": "Napkin Holder",
+    "series": "ND-401",
+    "collection": "Nordica",
+    "price": "₹220",
+    "priceValue": 220,
+    "category": "Napkin Holder",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Nordica Series",
+      "Series No. ND-401",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "ND-401",
+      "Collection": "Nordica",
+      "Material": "S.S 202",
+      "MRP": "₹220",
+      "Weight": "0.320 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Napkin Holder from Verenza Nordica collection. Series ND-401. Material: S.S 202. MRP ₹220.",
+    "image": "assets/images/products/CA-401.jpg",
+    "images": [
+      "assets/images/products/CA-401.jpg"
+    ],
+    "pdf": "assets/pdf/products/ND-401.pdf",
+    "weight": "0.320 gm"
+  },
+  {
+    "id": 30,
+    "name": "Soap Dish",
+    "series": "ND-402",
+    "collection": "Nordica",
+    "price": "₹225",
+    "priceValue": 225,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Nordica Series",
+      "Series No. ND-402",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "ND-402",
+      "Collection": "Nordica",
+      "Material": "S.S 202",
+      "MRP": "₹225",
+      "Weight": "0.186 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Soap Dish from Verenza Nordica collection. Series ND-402. Material: S.S 202. MRP ₹225.",
+    "image": "assets/images/products/CA-402.jpg",
+    "images": [
+      "assets/images/products/CA-402.jpg"
+    ],
+    "pdf": "assets/pdf/products/ND-402.pdf",
+    "weight": "0.186 gm"
+  },
+  {
+    "id": 31,
+    "name": "Robe Hook",
+    "series": "ND-403",
+    "collection": "Nordica",
+    "price": "₹125",
+    "priceValue": 125,
+    "category": "Robe Hook",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 3.50 inch x W: 2.50 inch x H: 2.50 inch",
+    "features": [
+      "Verenza Nordica Series",
+      "Series No. ND-403",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "ND-403",
+      "Collection": "Nordica",
+      "Material": "S.S 202",
+      "MRP": "₹125",
+      "Weight": "0.85 gm",
+      "Dimensions": "L: 3.50 inch x W: 2.50 inch x H: 2.50 inch"
+    },
+    "description": "Robe Hook from Verenza Nordica collection. Series ND-403. Material: S.S 202. MRP ₹125.",
+    "image": "assets/images/products/CA-403.jpg",
+    "images": [
+      "assets/images/products/CA-403.jpg"
+    ],
+    "pdf": "assets/pdf/products/ND-403.pdf",
+    "weight": "0.85 gm"
+  },
+  {
+    "id": 32,
+    "name": "Towel Stand",
+    "series": "ND-404",
+    "collection": "Nordica",
+    "price": "₹440",
+    "priceValue": 440,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 25 inch x W: 4 inch x H: 3.50 inch",
+    "features": [
+      "Verenza Nordica Series",
+      "Series No. ND-404",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "ND-404",
+      "Collection": "Nordica",
+      "Material": "S.S 202",
+      "MRP": "₹440",
+      "Weight": "0.450 gm",
+      "Dimensions": "L: 25 inch x W: 4 inch x H: 3.50 inch"
+    },
+    "description": "Towel Stand from Verenza Nordica collection. Series ND-404. Material: S.S 202. MRP ₹440.",
+    "image": "assets/images/products/CA-404.jpg",
+    "images": [
+      "assets/images/products/CA-404.jpg"
+    ],
+    "pdf": "assets/pdf/products/ND-404.pdf",
+    "weight": "0.450 gm"
+  },
+  {
+    "id": 33,
+    "name": "Tooth Brush Holder",
+    "series": "ND-405",
+    "collection": "Nordica",
+    "price": "₹345",
+    "priceValue": 345,
+    "category": "Tooth Brush Holder",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Nordica Series",
+      "Series No. ND-405",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "ND-405",
+      "Collection": "Nordica",
+      "Material": "S.S 202",
+      "MRP": "₹345",
+      "Weight": "0.276 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Tooth Brush Holder from Verenza Nordica collection. Series ND-405. Material: S.S 202. MRP ₹345.",
+    "image": "assets/images/products/CA-405.jpg",
+    "images": [
+      "assets/images/products/CA-405.jpg"
+    ],
+    "pdf": "assets/pdf/products/ND-405.pdf",
+    "weight": "0.276 gm"
+  },
+  {
+    "id": 34,
+    "name": "Liquid Dispenser",
+    "series": "ND-406",
+    "collection": "Nordica",
+    "price": "₹475",
+    "priceValue": 475,
+    "category": "Soap Dispenser",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 4 inch",
+    "features": [
+      "Verenza Nordica Series",
+      "Series No. ND-406",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "ND-406",
+      "Collection": "Nordica",
+      "Material": "S.S 202",
+      "MRP": "₹475",
+      "Weight": "0.315 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 4 inch"
+    },
+    "description": "Liquid Dispenser from Verenza Nordica collection. Series ND-406. Material: S.S 202. MRP ₹475.",
+    "image": "assets/images/products/CA-406.jpg",
+    "images": [
+      "assets/images/products/CA-406.jpg"
+    ],
+    "pdf": "assets/pdf/products/ND-406.pdf",
+    "weight": "0.315 gm"
+  },
+  {
+    "id": 35,
+    "name": "Soap Dish With Tooth Brush Holder",
+    "series": "ND-407",
+    "collection": "Nordica",
+    "price": "₹480",
+    "priceValue": 480,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch",
+    "features": [
+      "Verenza Nordica Series",
+      "Series No. ND-407",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "ND-407",
+      "Collection": "Nordica",
+      "Material": "S.S 202",
+      "MRP": "₹480",
+      "Weight": "0.428 gm",
+      "Dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch"
+    },
+    "description": "Soap Dish With Tooth Brush Holder from Verenza Nordica collection. Series ND-407. Material: S.S 202. MRP ₹480.",
+    "image": "assets/images/products/CA-407.jpg",
+    "images": [
+      "assets/images/products/CA-407.jpg"
+    ],
+    "pdf": "assets/pdf/products/ND-407.pdf",
+    "weight": "0.428 gm"
+  },
+  {
+    "id": 36,
+    "name": "Double Soap Dish",
+    "series": "ND-408",
+    "collection": "Nordica",
+    "price": "₹345",
+    "priceValue": 345,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch",
+    "features": [
+      "Verenza Nordica Series",
+      "Series No. ND-408",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "ND-408",
+      "Collection": "Nordica",
+      "Material": "S.S 202",
+      "MRP": "₹345",
+      "Weight": "0.331 gm",
+      "Dimensions": "L: 9.50 inch x W: 5.50 inch x H: 4 inch"
+    },
+    "description": "Double Soap Dish from Verenza Nordica collection. Series ND-408. Material: S.S 202. MRP ₹345.",
+    "image": "assets/images/products/CA-408.jpg",
+    "images": [
+      "assets/images/products/CA-408.jpg"
+    ],
+    "pdf": "assets/pdf/products/ND-408.pdf",
+    "weight": "0.331 gm"
+  },
+  {
+    "id": 37,
+    "name": "Towel Rack",
+    "series": "ND-409",
+    "collection": "Nordica",
+    "price": "₹790",
+    "priceValue": 790,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 25.5 inch x W: 10 inch x H: 5 inch",
+    "features": [
+      "Verenza Nordica Series",
+      "Series No. ND-409",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "ND-409",
+      "Collection": "Nordica",
+      "Material": "S.S 202",
+      "MRP": "₹790",
+      "Weight": "0.720 gm",
+      "Dimensions": "L: 25.5 inch x W: 10 inch x H: 5 inch"
+    },
+    "description": "Towel Rack from Verenza Nordica collection. Series ND-409. Material: S.S 202. MRP ₹790.",
+    "image": "assets/images/products/CA-409.jpg",
+    "images": [
+      "assets/images/products/CA-409.jpg"
+    ],
+    "pdf": "assets/pdf/products/ND-409.pdf",
+    "weight": "0.720 gm"
+  },
+  {
+    "id": 38,
+    "name": "Soap Dish With Tooth Brush Holder",
+    "series": "AV-501",
+    "collection": "Aveline",
+    "price": "₹347 (Gloss) | ₹400 (Rose Gold/Black)",
+    "priceValue": 347,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 9 inch x W: 5.50 inch x H: 4.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-501",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-501",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹347 (Gloss) | ₹400 (Rose Gold/Black)",
+      "Weight": "0.307 gm",
+      "Dimensions": "L: 9 inch x W: 5.50 inch x H: 4.50 inch"
+    },
+    "description": "Soap Dish With Tooth Brush Holder from Verenza Aveline collection. Series AV-501. Material: S.S 202. MRP ₹347 (Gloss) | ₹400 (Rose Gold/Black).",
+    "image": "assets/images/products/501-GL.jpg",
+    "images": [
+      "assets/images/products/501-GL.jpg",
+      "assets/images/products/501-RG.png",
+      "assets/images/products/501-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-501.pdf",
+    "finishes": {
+      "Gloss": 347,
+      "Rose Gold": 400,
+      "Black": 400
+    },
+    "weight": "0.307 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/501-GL.jpg"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/501-RG.png"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/501-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Soap Dish With Liquid Dispenser",
+    "series": "AV-502",
+    "collection": "Aveline",
+    "price": "₹425 (Gloss) | ₹475 (Rose Gold/Black)",
+    "priceValue": 425,
+    "category": "Soap Dispenser",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 9 inch x W: 5.50 inch x H: 4.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-502",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-502",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹425 (Gloss) | ₹475 (Rose Gold/Black)",
+      "Weight": "0.300 gm",
+      "Dimensions": "L: 9 inch x W: 5.50 inch x H: 4.50 inch"
+    },
+    "description": "Soap Dish With Liquid Dispenser from Verenza Aveline collection. Series AV-502. Material: S.S 202. MRP ₹425 (Gloss) | ₹475 (Rose Gold/Black).",
+    "image": "assets/images/products/502-GL.jpg",
+    "images": [
+      "assets/images/products/502-GL.jpg",
+      "assets/images/products/502-RG.png",
+      "assets/images/products/502-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-502.pdf",
+    "finishes": {
+      "Gloss": 425,
+      "Rose Gold": 475,
+      "Black": 475
+    },
+    "weight": "0.300 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/502-GL.jpg"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/502-RG.png"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/502-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Double Soap Dish",
+    "series": "AV-503",
+    "collection": "Aveline",
+    "price": "₹347 (Gloss) | ₹400 (Rose Gold/Black)",
+    "priceValue": 347,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 9 inch x W: 5.50 inch x H: 4.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-503",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-503",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹347 (Gloss) | ₹400 (Rose Gold/Black)",
+      "Weight": "0.303 gm",
+      "Dimensions": "L: 9 inch x W: 5.50 inch x H: 4.50 inch"
+    },
+    "description": "Double Soap Dish from Verenza Aveline collection. Series AV-503. Material: S.S 202. MRP ₹347 (Gloss) | ₹400 (Rose Gold/Black).",
+    "image": "assets/images/products/503-GL.jpg",
+    "images": [
+      "assets/images/products/503-GL.jpg",
+      "assets/images/products/503-RG.png",
+      "assets/images/products/503-BL.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-503.pdf",
+    "finishes": {
+      "Gloss": 347,
+      "Rose Gold": 400,
+      "Black": 400
+    },
+    "weight": "0.303 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/503-GL.jpg"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/503-RG.png"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/503-BL.jpg"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Liquid Dispenser With Tooth Brush Holder",
+    "series": "AV-504",
+    "collection": "Aveline",
+    "price": "₹425 (Gloss) | ₹475 (Rose Gold/Black)",
+    "priceValue": 425,
+    "category": "Soap Dispenser",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 9 inch x W: 5.50 inch x H: 4.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-504",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-504",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹425 (Gloss) | ₹475 (Rose Gold/Black)",
+      "Weight": "0.304 gm",
+      "Dimensions": "L: 9 inch x W: 5.50 inch x H: 4.50 inch"
+    },
+    "description": "Liquid Dispenser With Tooth Brush Holder from Verenza Aveline collection. Series AV-504. Material: S.S 202. MRP ₹425 (Gloss) | ₹475 (Rose Gold/Black).",
+    "image": "assets/images/products/504-GL.png",
+    "images": [
+      "assets/images/products/504-GL.png",
+      "assets/images/products/504-RG.jpg",
+      "assets/images/products/504-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-504.pdf",
+    "finishes": {
+      "Gloss": 425,
+      "Rose Gold": 475,
+      "Black": 475
+    },
+    "weight": "0.304 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/504-GL.png"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/504-RG.jpg"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/504-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Three In One - Soap Dish With Tooth Brush Holder",
+    "series": "AV-505",
+    "collection": "Aveline",
+    "price": "₹635 (Gloss) | ₹700 (Rose Gold/Black)",
+    "priceValue": 635,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 5.75 inch x W: 5.15 inch x H: 4.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-505",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-505",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹635 (Gloss) | ₹700 (Rose Gold/Black)",
+      "Weight": "0.542 gm",
+      "Dimensions": "L: 5.75 inch x W: 5.15 inch x H: 4.50 inch"
+    },
+    "description": "Three In One - Soap Dish With Tooth Brush Holder from Verenza Aveline collection. Series AV-505. Material: S.S 202. MRP ₹635 (Gloss) | ₹700 (Rose Gold/Black).",
+    "image": "assets/images/products/505-GL.jpg",
+    "images": [
+      "assets/images/products/505-GL.jpg",
+      "assets/images/products/505-RG.png",
+      "assets/images/products/505-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-505.pdf",
+    "finishes": {
+      "Gloss": 635,
+      "Rose Gold": 700,
+      "Black": 700
+    },
+    "weight": "0.542 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/505-GL.jpg"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/505-RG.png"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/505-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Four In One - Soap Dish With Tooth Brush Holder",
+    "series": "AV-506",
+    "collection": "Aveline",
+    "price": "₹790 (Gloss) | ₹870 (Rose Gold/Black)",
+    "priceValue": 790,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 18.50 inch x W: 5.15 inch x H: 4.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-506",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-506",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹790 (Gloss) | ₹870 (Rose Gold/Black)",
+      "Weight": "0.660 gm",
+      "Dimensions": "L: 18.50 inch x W: 5.15 inch x H: 4.50 inch"
+    },
+    "description": "Four In One - Soap Dish With Tooth Brush Holder from Verenza Aveline collection. Series AV-506. Material: S.S 202. MRP ₹790 (Gloss) | ₹870 (Rose Gold/Black).",
+    "image": "assets/images/products/506-GL.png",
+    "images": [
+      "assets/images/products/506-GL.png",
+      "assets/images/products/506-RG.jpg",
+      "assets/images/products/506-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-506.pdf",
+    "finishes": {
+      "Gloss": 790,
+      "Rose Gold": 870,
+      "Black": 870
+    },
+    "weight": "0.660 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/506-GL.png"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/506-RG.jpg"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/506-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Four In One - Dispenser With Tooth Brush Holder",
+    "series": "AV-507",
+    "collection": "Aveline",
+    "price": "₹870 (Gloss) | ₹955 (Rose Gold/Black)",
+    "priceValue": 870,
+    "category": "Soap Dispenser",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 18.50 inch x W: 5.15 inch x H: 4.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-507",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-507",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹870 (Gloss) | ₹955 (Rose Gold/Black)",
+      "Weight": "0.655 gm",
+      "Dimensions": "L: 18.50 inch x W: 5.15 inch x H: 4.50 inch"
+    },
+    "description": "Four In One - Dispenser With Tooth Brush Holder from Verenza Aveline collection. Series AV-507. Material: S.S 202. MRP ₹870 (Gloss) | ₹955 (Rose Gold/Black).",
+    "image": "assets/images/products/507-GL.jpg",
+    "images": [
+      "assets/images/products/507-GL.jpg",
+      "assets/images/products/507-RG.png",
+      "assets/images/products/507-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-507.pdf",
+    "finishes": {
+      "Gloss": 870,
+      "Rose Gold": 955,
+      "Black": 955
+    },
+    "weight": "0.655 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/507-GL.jpg"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/507-RG.png"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/507-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Four In One - Double Step",
+    "series": "AV-508",
+    "collection": "Aveline",
+    "price": "₹1,020",
+    "priceValue": 1020,
+    "category": "Corner Shelf",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "As per catalogue",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-508",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-508",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹1,020",
+      "Weight": "0.941 gm"
+    },
+    "description": "Four In One - Double Step from Verenza Aveline collection. Series AV-508. Material: S.S 202. MRP ₹1,020.",
+    "image": "assets/images/products/508.jpg",
+    "images": [
+      "assets/images/products/508.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-508.pdf",
+    "weight": "0.941 gm"
+  },
+  {
+    "id": 46,
+    "name": "Single Shelf",
+    "series": "AV-509",
+    "collection": "Aveline",
+    "price": "₹500",
+    "priceValue": 500,
+    "category": "Corner Shelf",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "As per catalogue",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-509",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-509",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹500",
+      "Weight": "0.519 gm"
+    },
+    "description": "Single Shelf from Verenza Aveline collection. Series AV-509. Material: S.S 202. MRP ₹500.",
+    "image": "assets/images/products/509.jpg",
+    "images": [
+      "assets/images/products/509.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-509.pdf",
+    "weight": "0.519 gm"
+  },
+  {
+    "id": 47,
+    "name": "Single Shelf With Towel Rod",
+    "series": "AV-510",
+    "collection": "Aveline",
+    "price": "₹1,000",
+    "priceValue": 1000,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 16 inch x W: 9 inch x H: 5 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-510",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-510",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹1,000",
+      "Weight": "1 kg 0.25 gm",
+      "Dimensions": "L: 16 inch x W: 9 inch x H: 5 inch"
+    },
+    "description": "Single Shelf With Towel Rod from Verenza Aveline collection. Series AV-510. Material: S.S 202. MRP ₹1,000.",
+    "image": "assets/images/products/510.jpg",
+    "images": [
+      "assets/images/products/510.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-510.pdf",
+    "weight": "1 kg 0.25 gm"
+  },
+  {
+    "id": 48,
+    "name": "Double Shelf With Towel Rod",
+    "series": "AV-511",
+    "collection": "Aveline",
+    "price": "₹1,385",
+    "priceValue": 1385,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 17.15 inch x W: 16.15 inch x H: 5.15 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-511",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-511",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹1,385",
+      "Weight": "1 kg 0.571 gm",
+      "Dimensions": "L: 17.15 inch x W: 16.15 inch x H: 5.15 inch"
+    },
+    "description": "Double Shelf With Towel Rod from Verenza Aveline collection. Series AV-511. Material: S.S 202. MRP ₹1,385.",
+    "image": "assets/images/products/511.jpg",
+    "images": [
+      "assets/images/products/511.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-511.pdf",
+    "weight": "1 kg 0.571 gm"
+  },
+  {
+    "id": 49,
+    "name": "Single Shelf (Sizes)",
+    "series": "AV-512",
+    "collection": "Aveline",
+    "price": "₹482 (5×12) | ₹520 (5×15) | ₹559 (5×18)",
+    "priceValue": 482,
+    "category": "Corner Shelf",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 13 – 19 inch x W: 5.50 inch x H: 2.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-512",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-512",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹482 (5×12) | ₹520 (5×15) | ₹559 (5×18)",
+      "Weight": "0.412 – 0.705 gm",
+      "Dimensions": "L: 13 – 19 inch x W: 5.50 inch x H: 2.50 inch"
+    },
+    "description": "Single Shelf (Sizes) from Verenza Aveline collection. Series AV-512. Material: S.S 202. MRP ₹482 (5×12) | ₹520 (5×15) | ₹559 (5×18).",
+    "image": "assets/images/products/512.jpg",
+    "images": [
+      "assets/images/products/512.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-512.pdf",
+    "sizes": {
+      "5x12": 482,
+      "5x15": 520,
+      "5x18": 559
+    },
+    "weight": "0.412 – 0.705 gm"
+  },
+  {
+    "id": 50,
+    "name": "Corner Shelf 9×9",
+    "series": "AV-513",
+    "collection": "Aveline",
+    "price": "₹530 (Gloss) | ₹600 (Rose Gold/Black)",
+    "priceValue": 530,
+    "category": "Corner Shelf",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 10 inch x W: 9.75 inch x H: 2.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-513",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-513",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹530 (Gloss) | ₹600 (Rose Gold/Black)",
+      "Weight": "0.470 gm",
+      "Dimensions": "L: 10 inch x W: 9.75 inch x H: 2.50 inch"
+    },
+    "description": "Corner Shelf 9×9 from Verenza Aveline collection. Series AV-513. Material: S.S 202. MRP ₹530 (Gloss) | ₹600 (Rose Gold/Black).",
+    "image": "assets/images/products/513-GL.png",
+    "images": [
+      "assets/images/products/513-GL.png",
+      "assets/images/products/513-RG.jpg",
+      "assets/images/products/513-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-513.pdf",
+    "finishes": {
+      "Gloss": 530,
+      "Rose Gold": 600,
+      "Black": 600
+    },
+    "weight": "0.470 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/513-GL.png"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/513-RG.jpg"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/513-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Corner Shelf 12×12",
+    "series": "AV-12",
+    "collection": "Aveline",
+    "price": "₹600 (Gloss) | ₹710 (Rose Gold/Black)",
+    "priceValue": 600,
+    "category": "Corner Shelf",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 13 inch x W: 12.50 inch x H: 2.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-12",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-12",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹600 (Gloss) | ₹710 (Rose Gold/Black)",
+      "Weight": "0.740 gm",
+      "Dimensions": "L: 13 inch x W: 12.50 inch x H: 2.50 inch"
+    },
+    "description": "Corner Shelf 12×12 from Verenza Aveline collection. Series AV-12. Material: S.S 202. MRP ₹600 (Gloss) | ₹710 (Rose Gold/Black).",
+    "image": "assets/images/products/513-12-GL.jpg",
+    "images": [
+      "assets/images/products/513-12-GL.jpg",
+      "assets/images/products/513-12-RG.png",
+      "assets/images/products/513-12-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-12.pdf",
+    "finishes": {
+      "Gloss": 600,
+      "Rose Gold": 710,
+      "Black": 710
+    },
+    "weight": "0.740 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/513-12-GL.jpg"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/513-12-RG.png"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/513-12-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Round Rack 24\"",
+    "series": "AV-514",
+    "collection": "Aveline",
+    "price": "₹1,300 (CP 24\")",
+    "priceValue": 1300,
+    "category": "Towel Rod",
+    "material": "S.S 304",
+    "finish": "Chrome",
+    "dimensions": "L: 26 inch x W: 13 inch x H: 2 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-514",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-514",
+      "Collection": "Aveline",
+      "Material": "S.S 304",
+      "MRP": "₹1,300 (CP 24\")",
+      "Weight": "1 kg 0.225 gm",
+      "Dimensions": "L: 26 inch x W: 13 inch x H: 2 inch"
+    },
+    "description": "Round Rack 24\" from Verenza Aveline collection. Series AV-514. Material: S.S 304. MRP ₹1,300 (CP 24\").",
+    "image": "assets/images/products/514.jpg",
+    "images": [
+      "assets/images/products/514.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-514.pdf",
+    "weight": "1 kg 0.225 gm"
+  },
+  {
+    "id": 53,
+    "name": "Folding Rack 24\"",
+    "series": "AV-515",
+    "collection": "Aveline",
+    "price": "₹1,650 (CP) | ₹1,980 (Black 24\")",
+    "priceValue": 1650,
+    "category": "Towel Rod",
+    "material": "S.S 304",
+    "finish": "Chrome / Black",
+    "dimensions": "L: 25 inch x W: 17.15 inch x H: 2.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-515",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-515",
+      "Collection": "Aveline",
+      "Material": "S.S 304",
+      "MRP": "₹1,650 (CP) | ₹1,980 (Black 24\")",
+      "Weight": "1 kg 0.460 gm",
+      "Dimensions": "L: 25 inch x W: 17.15 inch x H: 2.50 inch"
+    },
+    "description": "Folding Rack 24\" from Verenza Aveline collection. Series AV-515. Material: S.S 304. MRP ₹1,650 (CP) | ₹1,980 (Black 24\").",
+    "image": "assets/images/products/515.jpg",
+    "images": [
+      "assets/images/products/515.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-515.pdf",
+    "weight": "1 kg 0.460 gm"
+  },
+  {
+    "id": 54,
+    "name": "Square Rack",
+    "series": "AV-516",
+    "collection": "Aveline",
+    "price": "₹1,100 (18\") | ₹1,160 (24\")",
+    "priceValue": 1100,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 20 – 26 inch x W: 13 inch x H: 2 – 2.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-516",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-516",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹1,100 (18\") | ₹1,160 (24\")",
+      "Weight": "1 kg 0.172 – 0.20 gm",
+      "Dimensions": "L: 20 – 26 inch x W: 13 inch x H: 2 – 2.50 inch"
+    },
+    "description": "Square Rack from Verenza Aveline collection. Series AV-516. Material: S.S 202. MRP ₹1,100 (18\") | ₹1,160 (24\").",
+    "image": "assets/images/products/516.jpg",
+    "images": [
+      "assets/images/products/516.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-516.pdf",
+    "sizes": {
+      "18": 1100,
+      "24": 1160
+    },
+    "weight": "1 kg 0.172 – 0.20 gm"
+  },
+  {
+    "id": 55,
+    "name": "Round Rack",
+    "series": "AV-517",
+    "collection": "Aveline",
+    "price": "₹1,000 (18\") | ₹1,060 (24\")",
+    "priceValue": 1000,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 20 – 26 inch x W: 13 inch x H: 2 – 2.50 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-517",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-517",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹1,000 (18\") | ₹1,060 (24\")",
+      "Weight": "0.950 gm – 1 kg 0.93 gm",
+      "Dimensions": "L: 20 – 26 inch x W: 13 inch x H: 2 – 2.50 inch"
+    },
+    "description": "Round Rack from Verenza Aveline collection. Series AV-517. Material: S.S 202. MRP ₹1,000 (18\") | ₹1,060 (24\").",
+    "image": "assets/images/products/517.jpg",
+    "images": [
+      "assets/images/products/517.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-517.pdf",
+    "sizes": {
+      "18": 1000,
+      "24": 1060
+    },
+    "weight": "0.950 gm – 1 kg 0.93 gm"
+  },
+  {
+    "id": 56,
+    "name": "Towel Rod",
+    "series": "AV-518",
+    "collection": "Aveline",
+    "price": "₹193 (12\") – ₹270 (36\")",
+    "priceValue": 193,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "Length: 12 – 36 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-518",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-518",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹193 (12\") – ₹270 (36\")",
+      "Weight": "0.227 – 0.362 gm",
+      "Dimensions": "Length: 12 – 36 inch"
+    },
+    "description": "Towel Rod from Verenza Aveline collection. Series AV-518. Material: S.S 202. MRP ₹193 (12\") – ₹270 (36\").",
+    "image": "assets/images/products/518.jpg",
+    "images": [
+      "assets/images/products/518.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-518.pdf",
+    "weight": "0.227 – 0.362 gm"
+  },
+  {
+    "id": 57,
+    "name": "Solid Towel Rod",
+    "series": "AV-519",
+    "collection": "Aveline",
+    "price": "₹270 (12\") – ₹424 (36\")",
+    "priceValue": 270,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "Length: 12 – 36 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-519",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-519",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹270 (12\") – ₹424 (36\")",
+      "Weight": "0.489 – 0.670 gm",
+      "Dimensions": "Length: 12 – 36 inch"
+    },
+    "description": "Solid Towel Rod from Verenza Aveline collection. Series AV-519. Material: S.S 202. MRP ₹270 (12\") – ₹424 (36\").",
+    "image": "assets/images/products/519.jpg",
+    "images": [
+      "assets/images/products/519.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-519.pdf",
+    "weight": "0.489 – 0.670 gm"
+  },
+  {
+    "id": 58,
+    "name": "Square & Round ABS Towel Rod",
+    "series": "AV-520",
+    "collection": "Aveline",
+    "price": "₹212",
+    "priceValue": 212,
+    "category": "Towel Rod",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "As per catalogue",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-520",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-520",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹212"
+    },
+    "description": "Square & Round ABS Towel Rod from Verenza Aveline collection. Series AV-520. Material: S.S 202. MRP ₹212.",
+    "image": "assets/images/products/520.jpg",
+    "images": [
+      "assets/images/products/520.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-520.pdf"
+  },
+  {
+    "id": 59,
+    "name": "Four Step Napkin Stand",
+    "series": "AV-521",
+    "collection": "Aveline",
+    "price": "₹610",
+    "priceValue": 610,
+    "category": "Napkin Holder",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "As per catalogue",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-521",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-521",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹610",
+      "Weight": "0.560 gm"
+    },
+    "description": "Four Step Napkin Stand from Verenza Aveline collection. Series AV-521. Material: S.S 202. MRP ₹610.",
+    "image": "assets/images/products/521.jpg",
+    "images": [
+      "assets/images/products/521.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-521.pdf",
+    "weight": "0.560 gm"
+  },
+  {
+    "id": 60,
+    "name": "Single One Liquid Dispenser",
+    "series": "AV-522",
+    "collection": "Aveline",
+    "price": "₹286 (Gloss) | ₹326 (Rose Gold/Black)",
+    "priceValue": 286,
+    "category": "Soap Dispenser",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 3.15 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-522",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-522",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹286 (Gloss) | ₹326 (Rose Gold/Black)",
+      "Weight": "0.149 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 3.15 inch"
+    },
+    "description": "Single One Liquid Dispenser from Verenza Aveline collection. Series AV-522. Material: S.S 202. MRP ₹286 (Gloss) | ₹326 (Rose Gold/Black).",
+    "image": "assets/images/products/522-GL.png",
+    "images": [
+      "assets/images/products/522-GL.png",
+      "assets/images/products/522-RG.jpg",
+      "assets/images/products/522-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-522.pdf",
+    "finishes": {
+      "Gloss": 286,
+      "Rose Gold": 326,
+      "Black": 326
+    },
+    "weight": "0.149 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/522-GL.png"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/522-RG.jpg"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/522-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Single One Tooth Brush Holder",
+    "series": "AV-523",
+    "collection": "Aveline",
+    "price": "₹225 (Gloss) | ₹265 (Rose Gold/Black)",
+    "priceValue": 225,
+    "category": "Tooth Brush Holder",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 3.15 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-523",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-523",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹225 (Gloss) | ₹265 (Rose Gold/Black)",
+      "Weight": "0.160 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 3.15 inch"
+    },
+    "description": "Single One Tooth Brush Holder from Verenza Aveline collection. Series AV-523. Material: S.S 202. MRP ₹225 (Gloss) | ₹265 (Rose Gold/Black).",
+    "image": "assets/images/products/523-GL.png",
+    "images": [
+      "assets/images/products/523-GL.png",
+      "assets/images/products/523-RG.png",
+      "assets/images/products/523-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-523.pdf",
+    "finishes": {
+      "Gloss": 225,
+      "Rose Gold": 265,
+      "Black": 265
+    },
+    "weight": "0.160 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/523-GL.png"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/523-RG.png"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/523-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Single One Soap Dish",
+    "series": "AV-524",
+    "collection": "Aveline",
+    "price": "₹225 (Gloss) | ₹265 (Rose Gold/Black)",
+    "priceValue": 225,
+    "category": "Soap Dish",
+    "material": "S.S 202",
+    "finish": "Gloss / Rose Gold / Black (as per model)",
+    "dimensions": "L: 6 inch x W: 5 inch x H: 3.15 inch",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-524",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-524",
+      "Collection": "Aveline",
+      "Material": "S.S 202",
+      "MRP": "₹225 (Gloss) | ₹265 (Rose Gold/Black)",
+      "Weight": "0.150 gm",
+      "Dimensions": "L: 6 inch x W: 5 inch x H: 3.15 inch"
+    },
+    "description": "Single One Soap Dish from Verenza Aveline collection. Series AV-524. Material: S.S 202. MRP ₹225 (Gloss) | ₹265 (Rose Gold/Black).",
+    "image": "assets/images/products/524-GL.jpg",
+    "images": [
+      "assets/images/products/524-GL.jpg",
+      "assets/images/products/524-RG.png",
+      "assets/images/products/524-BL.png"
+    ],
+    "pdf": "assets/pdf/products/AV-524.pdf",
+    "finishes": {
+      "Gloss": 225,
+      "Rose Gold": 265,
+      "Black": 265
+    },
+    "weight": "0.150 gm",
+    "finishImages": [
+      {
+        "finish": "Glossy",
+        "suffix": "GL",
+        "image": "assets/images/products/524-GL.jpg"
+      },
+      {
+        "finish": "Rose Gold",
+        "suffix": "RG",
+        "image": "assets/images/products/524-RG.png"
+      },
+      {
+        "finish": "Black",
+        "suffix": "BL",
+        "image": "assets/images/products/524-BL.png"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Toilet Paper Holder",
+    "series": "AV-525",
+    "collection": "Aveline",
+    "price": "₹660 (CP)",
+    "priceValue": 660,
+    "category": "Tissue Holder",
+    "material": "S.S 304",
+    "finish": "Chrome",
+    "dimensions": "As per catalogue",
+    "features": [
+      "Verenza Aveline Series",
+      "Series No. AV-525",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "AV-525",
+      "Collection": "Aveline",
+      "Material": "S.S 304",
+      "MRP": "₹660 (CP)",
+      "Weight": "0.348 gm"
+    },
+    "description": "Toilet Paper Holder from Verenza Aveline collection. Series AV-525. Material: S.S 304. MRP ₹660 (CP).",
+    "image": "assets/images/products/525.jpg",
+    "images": [
+      "assets/images/products/525.jpg"
+    ],
+    "pdf": "assets/pdf/products/AV-525.pdf",
+    "weight": "0.348 gm"
+  },
+  {
+    "id": 64,
+    "name": "Toilet Paper Holder",
+    "series": "CL-526",
+    "collection": "Culina",
+    "price": "₹330",
+    "priceValue": 330,
+    "category": "Tissue Holder",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 6.50 inch x W: 4 inch x H: 3 inch",
+    "features": [
+      "Verenza Culina Series",
+      "Series No. CL-526",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CL-526",
+      "Collection": "Culina",
+      "Material": "S.S 202",
+      "MRP": "₹330",
+      "Weight": "0.256 gm",
+      "Dimensions": "L: 6.50 inch x W: 4 inch x H: 3 inch"
+    },
+    "description": "Toilet Paper Holder from Verenza Culina collection. Series CL-526. Material: S.S 202. MRP ₹330.",
+    "image": "assets/images/products/KT-526.jpg",
+    "images": [
+      "assets/images/products/KT-526.jpg"
+    ],
+    "pdf": "assets/pdf/products/CL-526.pdf",
+    "weight": "0.256 gm"
+  },
+  {
+    "id": 65,
+    "name": "Kitchen Cutlery Holder",
+    "series": "CL-527",
+    "collection": "Culina",
+    "price": "₹770",
+    "priceValue": 770,
+    "category": "Kitchen Accessories",
+    "material": "S.S 202",
+    "finish": "Gloss",
+    "dimensions": "L: 5.75 inch x W: 5.15 inch x H: 4.50 inch",
+    "features": [
+      "Verenza Culina Series",
+      "Series No. CL-527",
+      "Premium S.S finish",
+      "Corrosion resistant"
+    ],
+    "specifications": {
+      "Series Number": "CL-527",
+      "Collection": "Culina",
+      "Material": "S.S 202",
+      "MRP": "₹770",
+      "Weight": "0.589 gm",
+      "Dimensions": "L: 5.75 inch x W: 5.15 inch x H: 4.50 inch"
+    },
+    "description": "Kitchen Cutlery Holder from Verenza Culina collection. Series CL-527. Material: S.S 202. MRP ₹770.",
+    "image": "assets/images/products/KT-527.jpg",
+    "images": [
+      "assets/images/products/KT-527.jpg"
+    ],
+    "pdf": "assets/pdf/products/CL-527.pdf",
+    "weight": "0.589 gm"
+  }
+]

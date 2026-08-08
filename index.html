@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verenza | Premium Stainless Steel Bathroom Accessories</title>
+  <meta name="description" content="Verenza designs and manufactures premium stainless steel bathroom accessories — towel rings, racks, shelves and kitchen organizers crafted for modern homes." />
+  <meta name="keywords" content="stainless steel bathroom accessories, towel ring, towel hanger, bathroom shelf, Verenza" />
+  <link rel="canonical" href="https://www.verenza.com/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="grain"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <div id="preloader"><span class="pre-mark">Verenza</span><div class="loader-bar"></div></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header header--overlay">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo/verenza.png" alt="Verenza logo" class="logo-dark" />
+        <img src="assets/images/logo/verenzaWhite.png" alt="Verenza white logo" class="logo-white" />
+      </a>
+      <div class="header-right">
+        <nav class="main-nav-inline">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <a href="products.html">Products</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="catalogue.html">Catalogue</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a href="contact.html" class="header-quote">Get a Quote</a>
+        <button class="menu-trigger" id="menuTrigger" aria-label="Open menu">
+          <span class="bars"><span></span><span></span><span></span></span>
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== NAV OVERLAY ===================== -->
+  <div class="nav-overlay" id="navOverlay">
+    <button class="nav-close" id="navClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <div class="nav-overlay-inner">
+      <ul class="nav-links">
+        <li><a href="index.html" data-preview="home">Home</a></li>
+        <li><a href="about.html" data-preview="about">About Us</a></li>
+        <li><a href="products.html" data-preview="products">Products</a></li>
+        <li><a href="gallery.html" data-preview="gallery">Gallery</a></li>
+        <li><a href="catalogue.html" data-preview="catalogue">Catalogue</a></li>
+        <li><a href="contact.html" data-preview="contact">Contact Us</a></li>
+      </ul>
+      <div class="nav-overlay-media">
+        <img src="products/RE-201.jpg" class="nav-preview is-active" data-key="home" alt="" />
+        <img src="products/CA-405.jpg" class="nav-preview" data-key="about" alt="" />
+        <img src="products/KV-104.jpg" class="nav-preview" data-key="products" alt="" />
+        <img src="products/BR-305.jpg" class="nav-preview" data-key="gallery" alt="" />
+        <img src="products/510.jpg" class="nav-preview" data-key="catalogue" alt="" />
+        <img src="products/CA-401.jpg" class="nav-preview" data-key="contact" alt="" />
+      </div>
+    </div>
+    <div class="nav-overlay-foot">
+      <span>&copy; <span id="year2"></span> Verenza Enterprise</span>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== HERO SLIDER ===================== -->
+  <section class="hero-slider">
+    <div class="hero-slides"></div>
+    <div class="hero-shade"></div>
+
+    <div class="container hero-content-wrap">
+      <div class="hero-text"></div>
+      <div class="hero-bottom-row">
+        <div class="hero-index">
+          <span class="cur">01</span>
+          <span class="hero-index-bar"><i></i></span>
+          <span class="tot">/ 05</span>
+        </div>
+        <div class="hero-arrows">
+          <button class="harrow prev" aria-label="Previous slide"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="harrow next" aria-label="Next slide"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-filmstrip"></div>
+  </section>
+
+  <script>
+    window.HERO_SLIDES = [
+      {
+        img: "assets/images/gallery/gallery1.png",
+        alt: "Chrome towel rack in a premium bathroom suite",
+        tag: "Lifestyle Collection",
+        title: "Complete bathroom stories, beautifully finished",
+        sub: "From towel rack to shower fitting — every Verenza piece is designed to belong in the same room."
+      },
+      {
+        img: "assets/images/gallery/gallery5.png",
+        alt: "Two-tier chrome storage rack beside a vanity mirror",
+        tag: "Storage &amp; Style",
+        title: "Designed to complement every vanity",
+        sub: "Multi-tier racks and holders that keep essentials organized without breaking the room's design."
+      },
+      {
+        img: "assets/images/gallery/gallery10.png",
+        alt: "Matte black swivel towel rack in a modern bathroom",
+        tag: "Black Edition",
+        title: "Modern finishes for modern homes",
+        sub: "Matte black and brushed finishes engineered with the same 304-grade durability underneath."
+      },
+      {
+        img: "assets/images/gallery/gallery15.png",
+        alt: "Wall-mounted soap and toothbrush holder set",
+        tag: "Accessory Sets",
+        title: "Small details, exceptional craft",
+        sub: "Soap dishes, toothbrush holders and hooks finished to the same mirror-polish standard as our flagship pieces."
+      },
+      {
+        img: "assets/images/gallery/gallery20.png",
+        alt: "Round backlit mirror with matching bath fittings",
+        tag: "Complete Ensembles",
+        title: "Every fixture, perfectly placed",
+        sub: "Coordinated fittings for vanities, showers and storage — one finish, one standard, throughout."
+      }
+    ];
+  </script>
+
+  <!-- ===================== INTRO / ABOUT INDEX ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="split-editorial">
+        <div class="g-start-1">
+          <span class="tag">About Verenza</span>
+        </div>
+        <p class="lede reveal">Verenza brings <em>fifteen years</em> of precision engineering to every bathroom — blending 304-grade stainless steel with a design language built for modern living.</p>
+        <div class="side reveal">
+          <p class="body-sub">We blend modern aesthetics with industrial-grade durability, bringing premium quality into everyday spaces across India.</p>
+          <a href="about.html" class="btn-line" style="margin-top:22px;">Our Story <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="offset-media reveal-scale">
+        <div class="offset-media-frame">
+          <img src="assets/images/gallery/gallery1.png" alt="Verenza stainless steel craftsmanship" />
+        </div>
+        <div class="offset-badge">
+          <div class="num">15+</div>
+          <div class="lbl">Years of Craft</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CATEGORY BENTO ===================== -->
+  <section class="section bg-deep">
+    <div class="container">
+      <span class="tag">Collections</span>
+      <h2 class="section-title reveal" style="max-width:640px;">Shop by category</h2>
+      <div class="cat-bento" style="margin-top:50px;" data-stagger>
+        <a href="products.html#bath" class="cat-card is-feature">
+          <span class="cat-card-count">26 Designs</span>
+          <img src="products/510.jpg" alt="Bath Racks & Holders" loading="lazy" />
+          <div class="cat-card-body">
+            <h3>Bath Racks &amp; Holders</h3>
+            <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="products.html#kv" class="cat-card">
+          <span class="cat-card-count">9 Designs</span>
+          <img src="products/KV-101.jpg" alt="Designer Towel Rings" loading="lazy" />
+          <div class="cat-card-body">
+            <h3>Designer Towel Rings</h3>
+            <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="products.html#re" class="cat-card">
+          <span class="cat-card-count">9 Designs</span>
+          <img src="products/RE-201.jpg" alt="Premium Towel Rings" loading="lazy" />
+          <div class="cat-card-body">
+            <h3>Premium Towel Rings</h3>
+            <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="products.html#br" class="cat-card">
+          <span class="cat-card-count">10 Designs</span>
+          <img src="products/BR-301.jpg" alt="Decorative Hangers" loading="lazy" />
+          <div class="cat-card-body">
+            <h3>Decorative Hangers</h3>
+            <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="products.html#ca" class="cat-card">
+          <span class="cat-card-count">9 Designs</span>
+          <img src="products/CA-401.jpg" alt="Corner Shelves" loading="lazy" />
+          <div class="cat-card-body">
+            <h3>Corner Shelves</h3>
+            <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="products.html#kt" class="cat-card">
+          <span class="cat-card-count">2 Designs</span>
+          <img src="products/KT-526.jpg" alt="Kitchen Organizers" loading="lazy" />
+          <div class="cat-card-body">
+            <h3>Kitchen Organizers</h3>
+            <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURED PRODUCTS ===================== -->
+  <section class="section">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:30px; flex-wrap:wrap; margin-bottom:44px;">
+        <div>
+          <span class="tag">Featured</span>
+          <h2 class="section-title" style="margin-bottom:0;">Best-selling steel essentials</h2>
+        </div>
+        <div class="strip-nav">
+          <button class="snav strip-prev" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="snav strip-next" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+      <div class="swiper strip-swiper">
+        <div class="swiper-wrapper" id="featuredSwiper"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS ===================== -->
+  <section class="section bg-deep">
+    <div class="container">
+      <span class="tag">Craftsmanship</span>
+      <h2 class="section-title reveal" style="max-width:600px;">How we craft every piece</h2>
+      <p class="body-sub reveal">Every Verenza product moves through a careful four-stage journey — from raw stainless steel to a flawless, ready-to-install finish.</p>
+      <div class="process-row" style="margin-top:50px;" data-stagger>
+        <div class="process-col"><span class="pnum">01</span><h4>Material Selection</h4><p>304-grade stainless steel sheets and rods chosen for strength and shine.</p></div>
+        <div class="process-col"><span class="pnum">02</span><h4>Design &amp; Cutting</h4><p>Precision CNC laser cutting and bending bring each design to life.</p></div>
+        <div class="process-col"><span class="pnum">03</span><h4>Mirror Polishing</h4><p>Multi-stage buffing delivers a brilliant, long-lasting mirror finish.</p></div>
+        <div class="process-col"><span class="pnum">04</span><h4>Quality &amp; Packing</h4><p>Every batch is inspected and securely packed before dispatch.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS BAND ===================== -->
+  <section class="stats-band">
+    <div class="bg-img"><img src="assets/images/gallery/gallery14.png" alt="Verenza stainless steel manufacturing" /></div>
+    <div class="container">
+      <span class="tag" style="color:var(--champagne);">By The Numbers</span>
+      <div class="stats-row" style="margin-top:20px;">
+        <div class="stat-ring-item">
+          <div class="stat-ring">
+            <svg viewBox="0 0 110 110"><circle class="ring-track" cx="55" cy="55" r="52" /><circle class="ring-fill" cx="55" cy="55" r="52" data-pct="82" /></svg>
+            <div class="stat-ring-center"><i class="fa-solid fa-swatchbook"></i><div class="num" data-count="65" data-suffix="+">0</div></div>
+          </div>
+          <div class="lbl">Product Designs</div>
+        </div>
+        <div class="stat-ring-item">
+          <div class="stat-ring">
+            <svg viewBox="0 0 110 110"><circle class="ring-track" cx="55" cy="55" r="52" /><circle class="ring-fill" cx="55" cy="55" r="52" data-pct="68" /></svg>
+            <div class="stat-ring-center"><i class="fa-solid fa-award"></i><div class="num" data-count="15" data-suffix="+">0</div></div>
+          </div>
+          <div class="lbl">Years Experience</div>
+        </div>
+        <div class="stat-ring-item">
+          <div class="stat-ring">
+            <svg viewBox="0 0 110 110"><circle class="ring-track" cx="55" cy="55" r="52" /><circle class="ring-fill" cx="55" cy="55" r="52" data-pct="92" /></svg>
+            <div class="stat-ring-center"><i class="fa-solid fa-user-group"></i><div class="num" data-count="500" data-suffix="+">0</div></div>
+          </div>
+          <div class="lbl">Happy Clients</div>
+        </div>
+        <div class="stat-ring-item">
+          <div class="stat-ring">
+            <svg viewBox="0 0 110 110"><circle class="ring-track" cx="55" cy="55" r="52" /><circle class="ring-fill" cx="55" cy="55" r="52" data-pct="60" /></svg>
+            <div class="stat-ring-center"><i class="fa-solid fa-map-location-dot"></i><div class="num" data-count="20" data-suffix="+">0</div></div>
+          </div>
+          <div class="lbl">Cities Served</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY PREVIEW ===================== -->
+  <section class="section">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:30px; flex-wrap:wrap; margin-bottom:44px;">
+        <div>
+          <span class="tag">Showcase</span>
+          <h2 class="section-title" style="margin-bottom:0;">A closer look at our craft</h2>
+        </div>
+        <a href="gallery.html" class="btn-line">View Full Gallery <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="mosaic">
+        <a href="gallery.html" class="mosaic-item tall"><img src="products/KV-104.jpg" alt="Towel Rings" /><span class="cap">Towel Rings <i class="fa-solid fa-arrow-up-right"></i></span></a>
+        <a href="gallery.html" class="mosaic-item"><img src="products/BR-305.jpg" alt="Towel Hangers" /><span class="cap">Towel Hangers <i class="fa-solid fa-arrow-up-right"></i></span></a>
+        <a href="gallery.html" class="mosaic-item"><img src="products/CA-403.jpg" alt="Corner Shelves" /><span class="cap">Corner Shelves <i class="fa-solid fa-arrow-up-right"></i></span></a>
+        <a href="gallery.html" class="mosaic-item tall"><img src="products/RE-206.jpg" alt="Premium Rings" /><span class="cap">Premium Rings <i class="fa-solid fa-arrow-up-right"></i></span></a>
+        <a href="gallery.html" class="mosaic-item"><img src="products/515.jpg" alt="Bath Racks" /><span class="cap">Bath Racks <i class="fa-solid fa-arrow-up-right"></i></span></a>
+        <a href="gallery.html" class="mosaic-item"><img src="products/KT-527.jpg" alt="Kitchen Organizers" /><span class="cap">Kitchen Organizers <i class="fa-solid fa-arrow-up-right"></i></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="cta-editorial bg-deep">
+    <div class="container">
+      <span class="tag" style="justify-content:center;">Get In Touch</span>
+      <h2 class="display-2 reveal">Ready to upgrade your space with Verenza?</h2>
+      <p class="body-sub reveal" style="margin:0 auto 34px;">Talk to our team for bulk pricing, dealership opportunities, or custom finishing options on our stainless steel range.</p>
+      <div class="btn-row">
+        <a href="contact.html" class="btn-fill"><span>Contact Us</span></a>
+        <a href="catalogue.html" class="btn-outline-editorial">Download Catalogue</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><img src="assets/images/logo/verenzaWhite.png" alt="Verenza" class="logo-footer" /></a>
+          <p>Verenza designs and manufactures premium stainless steel bathroom and kitchen accessories — combining modern aesthetics with industrial-grade durability.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Sitemap</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="catalogue.html">Catalogue</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="products.html#kv">Towel Rings</a></li>
+            <li><a href="products.html#br">Towel Hangers</a></li>
+            <li><a href="products.html#ca">Corner Shelves</a></li>
+            <li><a href="products.html#bath">Bath Racks &amp; Holders</a></li>
+            <li><a href="products.html#kt">Kitchen Organizers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li><a href="mailto:info@verenza.com">info@verenza.com</a></li>
+            <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+            <li><span style="color:rgba(255,255,255,.55); font-size:14px; display:block; margin-top:4px;">123 Industrial Estate, Rajkot, Gujarat</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Verenza Enterprise. All Rights Reserved.</p>
+        <p><a href="#">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="#">Terms &amp; Conditions</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/910000000000" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <a href="#" class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></a>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.16/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/products-json.js"></script>
+  <script src="assets/js/products-render.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
