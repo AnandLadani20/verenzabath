@@ -50,7 +50,7 @@
         $grid.html(catalog.map(productCard).join(""));
       }
       if ($featured.length) {
-        var featuredSeries = ["KV-101", "RE-204", "BR-301", "CA-401", "510", "KT-526", "BR-308", "KV-105"];
+        var featuredSeries = ["NV-101", "LM-204", "CS-301", "ND-401", "AV-510", "CL-526", "CS-308", "NV-105"];
         var items = featuredSeries
           .map(function (s) { return catalog.find(function (p) { return p.series === s; }); })
           .filter(Boolean);
